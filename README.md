@@ -29,7 +29,19 @@ Procedure
 •	Rectifier output 
 •	Filter output 
 •	Regulated output 
-•	Load voltage 
+•	Load voltage
+<img width="558" height="283" alt="Screenshot 2026-11-27 105907" src="https://github.com/user-attachments/assets/201fcd5e-0824-4a98-8cbd-1cc7cf813c5f" />
+<img width="567" height="277" alt="Screenshot 2026-11-27 105937" src="https://github.com/user-attachments/assets/fd380480-2cde-470b-a1cb-a43c34a9b3ef" />
+<img width="550" height="281" alt="Screenshot 2026-11-27 105954" src="https://github.com/user-attachments/assets/73bfab7a-819f-46ba-8067-8325978e38f0" />
+<img width="552" height="262" alt="Screenshot 2026-11-27 110012" src="https://github.com/user-attachments/assets/332b72d8-beed-406b-b13c-4b23e7117dbb" />
+<img width="536" height="281" alt="Screenshot 2026-11-27 110026" src="https://github.com/user-attachments/assets/fec7d542-5762-4924-9589-77b72c81521f" />
+<img width="546" height="271" alt="Screenshot 2026-11-27 110040" src="https://github.com/user-attachments/assets/38f7876d-c195-4a89-aa63-6d5ba514dd13" />
+
+
+
+
+
+
 ________________________________________
 Observation
 
