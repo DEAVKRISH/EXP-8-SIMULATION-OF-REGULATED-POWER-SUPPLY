@@ -32,6 +32,16 @@ Procedure
 •	Load voltage 
 ________________________________________
 Observation
+<img width="1010" height="498" alt="Screenshot 2026-11-29 174033" src="https://github.com/user-attachments/assets/f7f0ae79-b427-421e-b728-67a5125c1384" />
+<img width="998" height="517" alt="Screenshot 2026-11-29 174052" src="https://github.com/user-attachments/assets/083eb934-88ca-4f56-ae9c-148c60f9b39f" />
+<img width="1012" height="516" alt="Screenshot 2026-11-29 174114" src="https://github.com/user-attachments/assets/a0da1be7-86ba-4c5e-b772-40b2adaab6a2" />
+<img width="1013" height="513" alt="Screenshot 2026-11-29 174131" src="https://github.com/user-attachments/assets/33cc3dc7-6c26-4114-a929-ff1801579746" />
+<img width="1007" height="512" alt="Screenshot 2026-11-29 174146" src="https://github.com/user-attachments/assets/28d2d6b0-d38f-4250-b810-da6d0723b49b" />
+<img width="1011" height="517" alt="Screenshot 2026-11-29 174203" src="https://github.com/user-attachments/assets/f09392f5-a843-408a-a4aa-9471b82c41f3" />
+
+
+
+
 
 
 
